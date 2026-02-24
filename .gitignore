@@ -1,0 +1,19 @@
+.venv/
+venv/
+.env
+.env.*
+.bedrock_agentcore.yaml
+.bedrock_agentcore/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+# Editor swap files
+*~
+# System files
+.DS_Store
+Thumbs.db
